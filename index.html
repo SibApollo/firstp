@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Анна Соколова — Психолог-консультант</title>
+  <meta name="description" content="Индивидуальные консультации психолога онлайн и очно. Пространство спокойствия, доверия и бережной поддержки." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="На главную">
+        <span class="brand-name">Анна Соколова</span>
+        <span class="brand-role">психолог-консультант</span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#about" class="nav-link">Обо мне</a>
+        <a href="#topics" class="nav-link">Запросы</a>
+        <a href="#formats" class="nav-link">Форматы</a>
+        <a href="#process" class="nav-link">Как проходит</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>
+          Записаться на прием
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about" class="mobile-nav-link">Обо мне</a>
+        <a href="#topics" class="mobile-nav-link">С чем помогаю</a>
+        <a href="#formats" class="mobile-nav-link">Форматы и стоимость</a>
+        <a href="#process" class="mobile-nav-link">Как проходит встреча</a>
+        <a href="#contacts" class="mobile-nav-link">Контакты</a>
+        <button type="button" class="btn btn-primary mobile-nav-cta" data-open-booking>
+          Записаться на прием
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран (Hero) в стиле макета -->
+    <section class="hero">
+      <!-- Декоративная тонкая линия на фоне (как в референсе) -->
+      <svg class="hero-line-art" viewBox="0 0 720 360" fill="none" aria-hidden="true">
+        <path
+          d="M-40 245C45 145 168 108 232 165C294 220 205 322 142 292C85 265 135 165 265 152C385 140 468 235 610 198C662 184 700 155 735 128"
+          stroke="#E6D0BA"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        />
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Бережная психологическая поддержка</p>
+          <h1 class="hero-title">
+            Пространство<br />
+            <span>спокойствия, доверия</span><br />
+            и тепла
+          </h1>
+          <p class="hero-lead">
+            Помогаю бережно разобраться в переживаниях, пережить сложный период
+            и найти внутреннюю опору. Консультации онлайн и очно — в вашем темпе,
+            без оценок и готовых ярлыков.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking>
+              Записаться на прием
+            </button>
+            <a href="#formats" class="btn btn-ghost">Форматы и стоимость</a>
+          </div>
+          <p class="hero-note">
+            Первая встреча — знакомство и бережное прояснение вашего запроса · 50 минут
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Фон #65849B с деликатным ботаническим узором -->
+          <div class="portrait-backdrop" aria-hidden="true">
+            <svg class="botanical-overlay" viewBox="0 0 400 480" fill="none">
+              <path
+                d="M320 -20C285 55 270 130 295 210C315 275 360 330 410 375"
+                stroke="#263747"
+                stroke-opacity="0.14"
+                stroke-width="2"
+              />
+              <path
+                d="M286 48C235 35 190 52 162 92C205 102 248 92 286 48Z"
+                fill="#263747"
+                fill-opacity="0.09"
+              />
+              <path
+                d="M278 122C225 118 182 145 156 188C204 192 246 170 278 122Z"
+                fill="#263747"
+                fill-opacity="0.09"
+              />
+              <path
+                d="M294 202C242 208 205 240 185 288C232 282 268 255 294 202Z"
+                fill="#263747"
+                fill-opacity="0.09"
+              />
+              <path
+                d="M328 282C285 295 256 332 242 380C286 368 314 335 328 282Z"
+                fill="#263747"
+                fill-opacity="0.09"
+              />
+            </svg>
+          </div>
+
+          <figure class="portrait-frame">
+            <img
+              src="assets/portrait.jpg"
+              alt="Психолог-консультант в уютном светлом кабинете"
+              class="portrait-img"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок "Обо мне" (текст-заглушка для дальнейшего наполнения) -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-intro">
+          <p class="section-eyebrow">О специалисте</p>
+          <h2 class="section-title">Внимание к вашей истории и бережный диалог</h2>
+          <p class="section-text">
+            Здесь можно разместить живой рассказ о вашей маме: образование, подход
+            в работе, опыт и ценности. Пока это аккуратная основа, которую мы легко
+            заменим на настоящие факты.
+          </p>
+          <p class="section-text">
+            В работе для меня важнее всего ощущение безопасности и принятие:
+            на сессии не нужно «держать лицо» или подбирать правильные слова —
+            мы идем в том ритме, который подходит именно вам.
+          </p>
+
+          <div class="about-badges">
+            <div class="badge-item">
+              <span class="badge-value">8+ лет</span>
+              <span class="badge-label">частной практики</span>
+            </div>
+            <div class="badge-item">
+              <span class="badge-value">50 мин</span>
+              <span class="badge-label">длительность сессии</span>
+            </div>
+            <div class="badge-item">
+              <span class="badge-value">100%</span>
+              <span class="badge-label">конфиденциальность</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-card">
+          <div class="organic-swatches" aria-hidden="true">
+            <span class="swatch swatch-sand"></span>
+            <span class="swatch swatch-blue"></span>
+          </div>
+          <h3 class="about-card-title">Принципы работы</h3>
+          <ul class="principles-list">
+            <li>
+              <strong>Спокойствие и конфиденциальность</strong>
+              <span>Все, что звучит на встрече, остается строго между нами.</span>
+            </li>
+            <li>
+              <strong>Бережный темп</strong>
+              <span>Без давления, резких советов и навязывания решений.</span>
+            </li>
+            <li>
+              <strong>Профессиональная опора</strong>
+              <span>Регулярная супервизия, личная терапия и уважение к границам.</span>
+            </li>
+          </ul>
+          <p class="placeholder-hint">
+            * Имя, фото, стаж и образование сейчас указаны как пример — позже заменим на точные данные.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- С какими запросами работаю -->
+    <section class="section" id="topics">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Направления работы</p>
+          <h2 class="section-title">С какими запросами ко мне приходят</h2>
+          <p class="section-subtitle">
+            Даже если пока сложно сформулировать запрос точно — этого достаточно, чтобы начать разговор.
+          </p>
+        </div>
+
+        <div class="topics-grid">
+          <article class="topic-card">
+            <span class="topic-num">01</span>
+            <h3>Тревога и усталость</h3>
+            <p>Постоянное напряжение, ощущение выгорания, трудности со сном и нехватка сил на привычные дела.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-num">02</span>
+            <h3>Отношения и границы</h3>
+            <p>Сложности в паре, в семье или с близкими, чувство вины при отказе, поиск здоровой дистанции.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-num">03</span>
+            <h3>Самооценка и опора</h3>
+            <p>Внутренняя критика, сомнения в себе, страх ошибок и желание лучше слышать собственные желания.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-num">04</span>
+            <h3>Жизненные перемены</h3>
+            <p>Переезд, смена работы, расставание, возрастные кризисы и поиск новых ориентиров.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-num">05</span>
+            <h3>Сложные эмоции</h3>
+            <p>Обида, злость, подавленность или чувство одиночества, с которыми тяжело справляться в одиночку.</p>
+          </article>
+          <article class="topic-card">
+            <span class="topic-num">06</span>
+            <h3>Поддержка родителей</h3>
+            <p>Эмоциональная нагрузка в родительстве, напряжение в диалоге с детьми и забота о собственном ресурсе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форматы и стоимость -->
+    <section class="section formats-section" id="formats">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Форматы встреч</p>
+          <h2 class="section-title">Удобный для вас формат консультации</h2>
+          <p class="section-subtitle">
+            Стоимость и адрес кабинета можно будет уточнить и обновить позже.
+          </p>
+        </div>
+
+        <div class="formats-grid">
+          <article class="format-card">
+            <div class="format-tag">Онлайн</div>
+            <h3>Видео-консультация</h3>
+            <p class="format-desc">
+              Встреча в Zoom, Google Meet или Telegram из комфортной для вас обстановки,
+              из любой точки мира.
+            </p>
+            <ul class="format-meta">
+              <li>Продолжительность: 50 минут</li>
+              <li>Удобное время: утро, день или вечер</li>
+              <li>Подходит для разовой и регулярной работы</li>
+            </ul>
+            <div class="format-footer">
+              <div class="format-price">3 500 ₽ <span>/ сессия</span></div>
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-open-booking
+                data-format="Онлайн-консультация"
+              >
+                Записаться на прием
+              </button>
+            </div>
+          </article>
+
+          <article class="format-card format-card-featured">
+            <div class="format-tag format-tag-blue">Очно</div>
+            <h3>Встреча в кабинете</h3>
+            <p class="format-desc">
+              Спокойный, тихий кабинет, где можно отдохнуть от суеты, выпить чашку чая
+              и поговорить с глазу на глаз.
+            </p>
+            <ul class="format-meta">
+              <li>Продолжительность: 50 минут</li>
+              <li>Адрес: центр города (уточняется при записи)</li>
+              <li>Тихое приватное пространство</li>
+            </ul>
+            <div class="format-footer">
+              <div class="format-price">4 000 ₽ <span>/ сессия</span></div>
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-open-booking
+                data-format="Очная встреча"
+              >
+                Записаться на прием
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как проходит запись и ответы на вопросы -->
+    <section class="section" id="process">
+      <div class="container process-grid">
+        <div>
+          <p class="section-eyebrow">Простой путь</p>
+          <h2 class="section-title">Как проходит первая встреча</h2>
+          <ol class="steps-list">
+            <li>
+              <span class="step-dot">1</span>
+              <div>
+                <h3>Вы оставляете заявку</h3>
+                <p>Нажмите «Записаться на прием», укажите имя и удобный мессенджер или телефон.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-dot">2</span>
+              <div>
+                <h3>Согласуем день и время</h3>
+                <p>Я свяжусь с вами в течение дня, чтобы подобрать подходящее окно и формат.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-dot">3</span>
+              <div>
+                <h3>Знакомство и первая сессия</h3>
+                <p>Спокойно обсудим, что сейчас беспокоит, и наметим комфортный формат дальнейшей работы.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="faq-box">
+          <h3 class="faq-heading">Частые вопросы</h3>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="true">
+                <span>Нужно ли специально готовиться к первой встрече?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Нет, достаточно желания поговорить. Если сложно сформулировать запрос заранее,
+                  мы бережно разберем его вместе прямо на консультации.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Сколько консультаций обычно требуется?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Все зависит от вашего запроса. Иногда достаточно 1–3 встреч, чтобы навести ясность,
+                  а при глубоких темах комфортнее двигаться в регулярной терапии.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Можно ли перенести запись, если планы изменились?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Да, конечно. Достаточно предупредить не позднее чем за 24 часа, и мы спокойно
+                  подберем другое удобное время.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финальный призыв к записи и контакты -->
+    <section class="section cta-section" id="contacts">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-content">
+            <p class="section-eyebrow">Запись на консультацию</p>
+            <h2 class="section-title">Сделайте первый шаг в спокойном темпе</h2>
+            <p class="section-text">
+              Оставьте заявку на удобное время — я отвечу лично, и мы договоримся о встрече.
+            </p>
+            <div class="cta-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-open-booking>
+                Записаться на прием
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <h3>Контакты (шаблон)</h3>
+            <dl class="contact-list">
+              <div>
+                <dt>Телефон / WhatsApp</dt>
+                <dd><a href="tel:+79000000000">+7 (900) 000-00-00</a></dd>
+              </div>
+              <div>
+                <dt>Telegram</dt>
+                <dd><a href="https://t.me/" target="_blank" rel="noreferrer">@psychologist_name</a></dd>
+              </div>
+              <div>
+                <dt>Электронная почта</dt>
+                <dd><a href="mailto:hello@example.ru">hello@example.ru</a></dd>
+              </div>
+              <div>
+                <dt>Часы приема</dt>
+                <dd>Пн–Сб, с 10:00 до 20:00</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Анна Соколова · Психолог-консультант</p>
+      <a href="#top" class="footer-top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Модальное окно записи на прием -->
+  <div class="modal-backdrop" id="booking-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">
+        ✕
+      </button>
+
+      <div id="booking-form-view">
+        <p class="modal-eyebrow">Запись на консультацию</p>
+        <h2 class="modal-title" id="modal-title">Оставить заявку</h2>
+        <p class="modal-subtitle">
+          Оставьте контакты, и я свяжусь с вами, чтобы согласовать удобное время встречи.
+        </p>
+
+        <form id="booking-form" novalidate>
+          <div class="form-group">
+            <label for="client-name">Ваше имя <span class="req">*</span></label>
+            <input
+              type="text"
+              id="client-name"
+              name="name"
+              placeholder="Например, Елена"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-method">Где удобнее ответить</label>
+              <select id="contact-method" name="contactMethod">
+                <option value="Telegram">Telegram</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Телефон">Звонок по телефону</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="client-contact">Телефон или ник <span class="req">*</span></label>
+              <input
+                type="text"
+                id="client-contact"
+                name="contact"
+                placeholder="+7 (999) 123-45-67 или @username"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="session-format">Формат встречи</label>
+              <select id="session-format" name="format">
+                <option value="Онлайн-консультация">Онлайн-консультация</option>
+                <option value="Очная встреча">Очная встреча</option>
+                <option value="Пока не решил(а)">Пока не решил(а)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="preferred-time">Удобное время</label>
+              <select id="preferred-time" name="preferredTime">
+                <option value="Утро (10:00–13:00)">Утро (10:00–13:00)</option>
+                <option value="День (13:00–17:00)">День (13:00–17:00)</option>
+                <option value="Вечер (17:00–20:00)">Вечер (17:00–20:00)</option>
+                <option value="Любое удобное">Любое удобное</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="client-date">Желаемая дата (необязательно)</label>
+            <input type="date" id="client-date" name="preferredDate" />
+          </div>
+
+          <div class="form-group">
+            <label for="client-note">Кратко о запросе (по желанию)</label>
+            <textarea
+              id="client-note"
+              name="note"
+              rows="3"
+              placeholder="Можно написать пару слов о том, что сейчас важно обсудить"
+            ></textarea>
+          </div>
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="consent-checkbox" name="consent" required />
+            <span>Соглашаюсь на обработку указанных контактных данных для записи на прием</span>
+          </label>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submit-booking">
+            Отправить заявку
+          </button>
+        </form>
+      </div>
+
+      <div id="booking-success-view" class="success-view" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h2 class="modal-title">Заявка отправлена</h2>
+        <p class="modal-subtitle">
+          Спасибо за доверие! Я получила вашу заявку и свяжусь с вами в ближайшее время.
+        </p>
+        <div class="booking-summary" id="booking-summary"></div>
+        <div class="success-actions">
+          <button type="button" class="btn btn-primary" id="success-close">
+            Вернуться на сайт
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
